@@ -1,13 +1,13 @@
 # Tiago Felippe — página de pesquisa
 
-Site estático bilíngue de Tiago Felippe, pesquisador independente, com trajetória, catálogo de 28 registros públicos no Zenodo e links DOI.
+Site estático bilíngue de Tiago Felippe, pesquisador independente, com trajetória, catálogo de 29 registros públicos no Zenodo e links DOI.
 
 **Site:** https://samaritano1988.github.io/  
 **ORCID:** https://orcid.org/0009-0005-8100-0348
 
 ## GAPCORE · E13 · 19 de dezembro de 2026
 
-**Tiago Felippe (2026). [GAPCORE para agentes de IA e pesquisadores: sinais de finalidade e limites para a ação](https://samaritano1988.github.io/#gapcore-e13).** Ficha técnica, v1.0.0. [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/).
+**Tiago Felippe (2026). [GAPCORE para agentes de IA e pesquisadores: sinais de finalidade e limites para a ação](https://samaritano1988.github.io/#gapcore-e13).** Ficha técnica, v1.0.0. [DOI 10.5281/zenodo.25410902](https://doi.org/10.5281/zenodo.25410902) · [Zenodo](https://zenodo.org/records/25410902). [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/).
 
 Nos 24 trechos em português classificados como aptidão por seis agentes de IA, o classificador E10 marcou finalidade em 8 versões com a fonte após o sujeito e em 22 com a fonte antes de “para”. Em outro teste, com 48 pares construídos, a mudança de posição inverteu a ordem dos escores em 32 dos 41 pares elegíveis. A eficácia de um freio ético para agentes continua em aberto. Houve assistência substancial de IA na programação, na leitura, na análise e na redação. A avaliação humana independente ainda está pendente.
 
@@ -33,7 +33,7 @@ Ao reutilizar, cite Tiago Felippe, a versão e a fonte, indique a licença e sin
 
 ## Conteúdo
 
-- `index.html`: conteúdo completo em português e inglês, inclusive os 28 registros; os links permanecem disponíveis sem JavaScript.
+- `index.html`: conteúdo completo em português e inglês, inclusive os 29 registros; os links permanecem disponíveis sem JavaScript.
 - `styles.css`: apresentação responsiva e estilos de impressão.
 - `script.js`: seleção de idioma, busca e filtro por etapa.
 - `publications.json` reúne os metadados do catálogo e da ficha técnica E13.
@@ -48,7 +48,7 @@ Conteúdo conferido com a retrospectiva crítica e o manifesto publicados em 26 
 - https://doi.org/10.5281/zenodo.23664969
 - https://doi.org/10.5281/zenodo.23664997
 
-O catálogo reúne 24 registros históricos examinados na retrospectiva, os dois trabalhos acima e as duas publicações de novembro de 2026, o relato técnico CP080–A13 com complementos e o adendo sobre atribuição. Depósitos não equivalem a estudos independentes. As descrições são notas editoriais de leitura, e as categorias do site não substituem os metadados oficiais do Zenodo. Títulos originais são preservados nos dois idiomas.
+O catálogo reúne 24 registros históricos examinados na retrospectiva, os dois trabalhos acima, o relato técnico e o adendo de novembro e a ficha técnica E13 de dezembro de 2026. Depósitos não equivalem a estudos independentes. As descrições são notas editoriais de leitura, e as categorias do site não substituem os metadados oficiais do Zenodo. Títulos originais são preservados nos dois idiomas.
 
 Ao atualizar uma publicação, manter `index.html` e `publications.json` consistentes. Atualizar a data visível e `sitemap.xml` quando pertinente. As licenças de cada publicação e de seus arquivos devem ser consultadas no registro correspondente do Zenodo.
 

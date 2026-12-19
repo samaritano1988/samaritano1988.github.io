@@ -5,13 +5,13 @@
   "orcid": "0009-0005-8100-0348",
   "orcid_url": "https://orcid.org/0009-0005-8100-0348",
   "counts": {
-    "records": 28,
+    "records": 29,
     "historical_records_reviewed": 24,
-    "new_highlighted_records": 4
+    "new_highlighted_records": 5
   },
   "scope": {
-    "pt": "28 registros selecionados no Zenodo, incluindo 24 históricos, a retrospectiva e o manifesto de outubro e duas publicações de novembro de 2026. Alguns depósitos compartilham arquivos.",
-    "en": "28 selected Zenodo records, including 24 historical records, the October retrospective and manifesto, and two November 2026 publications. Some deposits share files."
+    "pt": "29 registros selecionados no Zenodo, incluindo 24 históricos, a retrospectiva e o manifesto de outubro, duas publicações de novembro e a ficha E13 de dezembro de 2026. Alguns depósitos compartilham arquivos.",
+    "en": "29 selected Zenodo records, including 24 historical records, the October retrospective and manifesto, two November publications and the December 2026 E13 technical brief. Some deposits share files."
   },
   "classification_note": {
     "pt": "As categorias organizam a leitura deste site e não substituem os tipos de recurso ou metadados oficiais no Zenodo. Os títulos originais foram preservados.",
@@ -62,6 +62,26 @@
     }
   ],
   "records": [
+    {
+      "doi": "10.5281/zenodo.25410902",
+      "title": "GAPCORE para agentes de IA e pesquisadores: sinais de finalidade e limites para a ação",
+      "publication_date": "2026-12-19",
+      "stage": "gapcore",
+      "kind": {
+        "pt": "Ficha técnica",
+        "en": "Technical brief"
+      },
+      "description": {
+        "pt": "A E13 mede como a posição de uma expressão altera o sinal de finalidade em português. Inclui tabelas, verificador e 12 casos didáticos para simular decisões sem ações externas.",
+        "en": "E13 measures how phrase position affects the purpose signal in Portuguese. Includes tables, a verifier and 12 teaching cases for simulating decisions without external actions."
+      },
+      "featured": true,
+      "reviewed_in_retrospective": false,
+      "examined_version": "1.0.0",
+      "id": "25410902",
+      "doi_url": "https://doi.org/10.5281/zenodo.25410902",
+      "url": "https://zenodo.org/records/25410902"
+    },
     {
       "doi": "10.5281/zenodo.24013356",
       "title": "Manifesto de atribuição e continuidade do GAPCORE",
@@ -742,6 +762,9 @@
         "sha256": "1005faaa7927ec05a80ceea03b5cbae975ed240aebf461c5510fe322f1941d9c",
         "bytes": 17681
       }
-    ]
+    ],
+    "doi": "10.5281/zenodo.25410902",
+    "record_url": "https://zenodo.org/records/25410902",
+    "deposit_status": "PUBLISHED"
   }
 }

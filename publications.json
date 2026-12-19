@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0.0",
-  "updated": "2026-11-06",
+  "updated": "2026-12-19",
   "author": "Tiago Felippe",
   "orcid": "0009-0005-8100-0348",
   "orcid_url": "https://orcid.org/0009-0005-8100-0348",
@@ -715,5 +715,33 @@
     "related_record": "10.5281/zenodo.23664997",
     "sha256": "aec082c1d6ebf1a112a6185e030f88f271b9d2eeeca5766881b535d9bb6ea8db",
     "doi": "10.5281/zenodo.24013356"
+  },
+  "technical_update": {
+    "title": "GAPCORE para agentes de IA e pesquisadores: sinais de finalidade e limites para a ação",
+    "author": "Tiago Felippe",
+    "language": "pt-BR",
+    "version": "1.0.0",
+    "date": "2026-12-19",
+    "license": "CC BY 4.0",
+    "license_url": "https://creativecommons.org/licenses/by/4.0/",
+    "url": "https://samaritano1988.github.io/#gapcore-e13",
+    "classification": "technical brief",
+    "files": [
+      {
+        "url": "https://samaritano1988.github.io/gapcore-e13/GAPCORE_E13_Ficha_Tecnica_20261219.pdf",
+        "sha256": "04e91588a57bff752dc6cb665b913d1d09cee3dd590dfbc5313a8cba160371f9",
+        "bytes": 73841
+      },
+      {
+        "url": "https://samaritano1988.github.io/gapcore-e13/GAPCORE_E13_Agentes_20261219.json",
+        "sha256": "3eadcd3265be5fb559420860e53be358a45bacf17347cc18ec9a473d12994946",
+        "bytes": 11397
+      },
+      {
+        "url": "https://samaritano1988.github.io/gapcore-e13/GAPCORE_E13_Anexos_20261219.zip",
+        "sha256": "1005faaa7927ec05a80ceea03b5cbae975ed240aebf461c5510fe322f1941d9c",
+        "bytes": 17681
+      }
+    ]
   }
 }

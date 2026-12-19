@@ -5,7 +5,29 @@ Site estático bilíngue de Tiago Felippe, pesquisador independente, com trajet�
 **Site:** https://samaritano1988.github.io/  
 **ORCID:** https://orcid.org/0009-0005-8100-0348
 
-## Nova publicação · 6 de novembro de 2026
+## GAPCORE · E13 · 19 de dezembro de 2026
+
+**Tiago Felippe (2026). [GAPCORE para agentes de IA e pesquisadores: sinais de finalidade e limites para a ação](https://samaritano1988.github.io/#gapcore-e13).** Ficha técnica, v1.0.0. [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/).
+
+Nos 24 trechos em português classificados como aptidão por seis agentes de IA, o classificador E10 marcou finalidade em 8 versões com a fonte após o sujeito e em 22 com a fonte antes de “para”. Em outro teste, com 48 pares construídos, a mudança de posição inverteu a ordem dos escores em 32 dos 41 pares elegíveis. A eficácia de um freio ético para agentes continua em aberto. Houve assistência substancial de IA na programação, na leitura, na análise e na redação. A avaliação humana independente ainda está pendente.
+
+In 24 Portuguese excerpts that six AI agents judged to express ability or readiness, the E10 classifier flagged purpose in 8 versions with the source phrase after the subject and in 22 with it before “para”. In a separate test of 48 constructed sentence pairs, comparing different positions reversed the score ranking in 32 of 41 eligible pairs. The effectiveness of an ethical brake for agents remains an open question. AI provided substantial assistance with programming, reading, analysis and writing. Independent human evaluation is pending.
+
+- [Ficha técnica / Technical brief (PDF)](gapcore-e13/GAPCORE_E13_Ficha_Tecnica_20261219.pdf)
+- [Protocolo para agentes / Agent protocol (JSON)](gapcore-e13/GAPCORE_E13_Agentes_20261219.json)
+- [Tabelas, verificador e casos simulados / Tables, verifier and simulated cases (ZIP)](gapcore-e13/GAPCORE_E13_Anexos_20261219.zip)
+
+Para conferir as contagens sem conexão, extraia o ZIP e execute o comando abaixo na pasta que contém o verificador. O script usa as pontuações divulgadas e dispensa a execução do classificador.
+
+To verify the counts offline, extract the ZIP and run the command below in the directory containing the verifier. The script uses the published scores without running the classifier. The three files are in Portuguese.
+
+```sh
+python3 -I -B verificar.py
+```
+
+Ao reutilizar, cite Tiago Felippe, a versão e a fonte, indique a licença e sinalize as alterações. / When reusing the material, credit Tiago Felippe, cite the version and source, link to the licence and indicate changes.
+
+## Manifesto · 6 de novembro de 2026
 
 [Manifesto de atribuição e continuidade do GAPCORE (PDF)](publicacoes/GAPCORE_Manifesto_e_Auditoria_2026-11-06.pdf) — Tiago Felippe. CC BY-NC 4.0 para este documento.
 
@@ -14,7 +36,7 @@ Site estático bilíngue de Tiago Felippe, pesquisador independente, com trajet�
 - `index.html`: conteúdo completo em português e inglês, inclusive os 28 registros; os links permanecem disponíveis sem JavaScript.
 - `styles.css`: apresentação responsiva e estilos de impressão.
 - `script.js`: seleção de idioma, busca e filtro por etapa.
-- `publications.json`: metadados estruturados do catálogo exibido.
+- `publications.json` reúne os metadados do catálogo e da ficha técnica E13.
 - `.nojekyll`: publicação direta dos arquivos estáticos no GitHub Pages.
 
 O site não exige dependências, etapa de compilação, chaves de API ou serviços pagos. Para publicação no GitHub Pages, usar a raiz `/` da branch `main`.

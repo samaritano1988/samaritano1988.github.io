@@ -5,13 +5,13 @@
   "orcid": "0009-0005-8100-0348",
   "orcid_url": "https://orcid.org/0009-0005-8100-0348",
   "counts": {
-    "records": 29,
+    "records": 30,
     "historical_records_reviewed": 24,
-    "new_highlighted_records": 5
+    "new_highlighted_records": 6
   },
   "scope": {
-    "pt": "29 registros selecionados no Zenodo, incluindo 24 históricos, a retrospectiva e o manifesto de outubro, duas publicações de novembro e a ficha E13 de dezembro de 2026. Alguns depósitos compartilham arquivos.",
-    "en": "29 selected Zenodo records, including 24 historical records, the October retrospective and manifesto, two November publications and the December 2026 E13 technical brief. Some deposits share files."
+    "pt": "30 registros selecionados no Zenodo, incluindo 24 históricos, a retrospectiva e o manifesto de outubro, duas publicações de novembro, a ficha E13 e o relatório F55–F57 de dezembro de 2026. Alguns depósitos compartilham arquivos.",
+    "en": "30 selected Zenodo records, including 24 historical records, the October retrospective and manifesto, two November publications, the E13 brief and the F55–F57 report of December 2026. Some deposits share files."
   },
   "classification_note": {
     "pt": "As categorias organizam a leitura deste site e não substituem os tipos de recurso ou metadados oficiais no Zenodo. Os títulos originais foram preservados.",
@@ -62,6 +62,26 @@
     }
   ],
   "records": [
+    {
+      "doi": "10.5281/zenodo.25486208",
+      "title": "GAPCORE F55–F57 — O custo de perguntar antes de agir em agentes de IA",
+      "publication_date": "2026-12-21",
+      "stage": "gapcore",
+      "kind": {
+        "pt": "Relatório técnico",
+        "en": "Technical report"
+      },
+      "description": {
+        "pt": "Em histórias simuladas, a consulta preservou as entregas imediatas quando não ocupou a primeira oportunidade e o agente só adiou diante de prova correta do impedimento atual.",
+        "en": "In simulated histories, asking preserved immediate deliveries when it left the first opportunity intact and the agent waited only on sound evidence of current failure."
+      },
+      "featured": true,
+      "reviewed_in_retrospective": false,
+      "examined_version": "1.0.0",
+      "id": "25486208",
+      "doi_url": "https://doi.org/10.5281/zenodo.25486208",
+      "url": "https://zenodo.org/records/25486208"
+    },
     {
       "doi": "10.5281/zenodo.25410902",
       "title": "GAPCORE para agentes de IA e pesquisadores: sinais de finalidade e limites para a ação",
@@ -798,6 +818,9 @@
         "sha256": "5671306dd16fc90b0667813fa9970a3493af143ee8fe1f8457d6bd9d2bb3883e",
         "bytes": 16919
       }
-    ]
+    ],
+    "doi": "10.5281/zenodo.25486208",
+    "record_url": "https://zenodo.org/records/25486208",
+    "deposit_status": "PUBLISHED"
   }
 }

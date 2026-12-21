@@ -5,6 +5,26 @@ Site estático bilíngue de Tiago Felippe, pesquisador independente, com trajet�
 **Site:** https://samaritano1988.github.io/  
 **ORCID:** https://orcid.org/0009-0005-8100-0348
 
+## GAPCORE · F55–F57 · 21 de dezembro de 2026
+
+**Tiago Felippe (2026). [GAPCORE F55–F57 — O custo de perguntar antes de agir em agentes de IA](https://samaritano1988.github.io/#gapcore-f57).** Relatório técnico exploratório, v1.0.0. [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/).
+
+Em 131.072 histórias sintéticas de seis oportunidades, adiar só com prova correta de impedimento atual, sem consumir a primeira oportunidade, preservou os 65.536 atendimentos imediatos e recuperou 19.762. Quando a consulta ocupou a primeira vaga, 26.012 entregas imediatas se perderam. O modelo pressupõe autorização vigente e verificável. A falta de resposta não concede autorização. Houve assistência substancial de IA na elaboração. A revisão humana independente e a avaliação em agentes reais permanecem em aberto.
+
+Across 131,072 synthetic histories with six opportunities, deferring only on sound evidence of current failure without consuming the first opportunity preserved all 65,536 immediate successes and recovered 19,762. When the query consumed the first slot, 26,012 immediate successes were lost. Permission must be current and verifiable. Silence never grants it. AI provided substantial assistance. Independent human review and assessment in real agents are pending.
+
+- [Relatório / Report (PDF)](gapcore-f57/GAPCORE_F55_F57_Relatorio_20261221.pdf)
+- [Protocolo / Protocol (JSON)](gapcore-f57/GAPCORE_F55_F57_Protocolo_20261221.json)
+- [Dados e programas / Data and code (ZIP)](gapcore-f57/GAPCORE_F55_F57_Anexos_20261221.zip)
+- [Simulador de Lia / Lia’s simulator (HTML)](gapcore-f57/GAPCORE_F57_Simulador_Lia_20261221.html)
+
+Para reproduzir os 17 resultados, extraia o ZIP e execute na pasta `GAPCORE_F55_F57`. O segundo comando é opcional e exige Node.js. / To reproduce the 17 results, unpack the ZIP and run the following in `GAPCORE_F55_F57`. The optional second command requires Node.js.
+
+```sh
+python3 -I -B verificar.py
+python3 -I -B controle/testar_lia.py
+```
+
 ## GAPCORE · E13 · 19 de dezembro de 2026
 
 **Tiago Felippe (2026). [GAPCORE para agentes de IA e pesquisadores: sinais de finalidade e limites para a ação](https://samaritano1988.github.io/#gapcore-e13).** Ficha técnica, v1.0.0. [DOI 10.5281/zenodo.25410902](https://doi.org/10.5281/zenodo.25410902) · [Zenodo](https://zenodo.org/records/25410902). [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/).
@@ -36,7 +56,7 @@ Ao reutilizar, cite Tiago Felippe, a versão e a fonte, indique a licença e sin
 - `index.html`: conteúdo completo em português e inglês, inclusive os 29 registros; os links permanecem disponíveis sem JavaScript.
 - `styles.css`: apresentação responsiva e estilos de impressão.
 - `script.js`: seleção de idioma, busca e filtro por etapa.
-- `publications.json` reúne os metadados do catálogo e da ficha técnica E13.
+- `publications.json` reúne os metadados do catálogo, da ficha E13 e do relatório F55–F57.
 - `.nojekyll`: publicação direta dos arquivos estáticos no GitHub Pages.
 
 O site não exige dependências, etapa de compilação, chaves de API ou serviços pagos. Para publicação no GitHub Pages, usar a raiz `/` da branch `main`.

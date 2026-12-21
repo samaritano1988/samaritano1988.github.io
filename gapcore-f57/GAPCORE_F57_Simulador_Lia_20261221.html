@@ -1,0 +1,266 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'unsafe-inline'; style-src 'unsafe-inline'; base-uri 'none'; form-action 'none'">
+<meta name="color-scheme" content="light">
+<title>GAPCORE F57 · Lia e o tempo de perguntar</title>
+<style>
+*{box-sizing:border-box}
+:root{--ink:#16364a;--sub:#435f6e;--line:#cbd9dc;--green:#066356;--mint:#e1f4ec;--amber:#884619;--sand:#fdf0dd;--red:#8f2f28;--pale:#eef4f7}
+body{margin:0;color:var(--ink);font:1rem/1.49 system-ui,-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;background:#f4f6f3}
+header{background:#102e41;color:white;border-top:5px solid #61cab0;padding:1.55rem 0 1.8rem}
+.wrap,main{width:min(1080px,93%);margin:0 auto}
+.top,.tag{font-size:.77rem;letter-spacing:.085em;text-transform:uppercase;font-weight:750}
+.top{display:flex;justify-content:space-between;gap:.45rem;flex-wrap:wrap;color:#a8e8d8}
+.top span:last-child{color:#dfeeed}
+h1,h2,h3,p{margin:0}
+h1{font:700 clamp(2.15rem,5vw,3.8rem)/1.06 Georgia,serif;letter-spacing:-.03em;margin:1.25rem 0 .65rem}
+header p{max-width:760px;font-size:1.05rem;color:#e3eff4}
+h2{font-size:1.23rem;line-height:1.25}
+h3{font-size:1.04rem;line-height:1.29}
+.panel,details{border:1px solid var(--line);border-radius:14px;background:white;padding:1.15rem;margin-top:1rem}
+fieldset{border:0;padding:0;min-width:0;margin:0}
+legend,summary{font-size:1rem;font-weight:700;padding:0}
+summary{cursor:pointer;color:var(--green)}
+.presets{display:flex;flex-wrap:wrap;gap:.46rem;margin-top:.7rem}
+button,select{cursor:pointer;font:inherit;min-height:44px;background:white;color:var(--ink);border:1px solid #89a1a8;border-radius:8px}
+button{padding:.49rem .65rem;font-weight:680;font-size:.88rem}
+button[aria-pressed=true]{color:white;background:var(--green);border-color:var(--green)}
+button:hover,select:hover{border-color:var(--green)}
+button:focus-visible,select:focus-visible,summary:focus-visible{outline:3px solid #b9540c;outline-offset:3px}
+.fields{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:.9rem;margin:1rem 0 .8rem}
+label{grid-column:span 2;font-size:.91rem;font-weight:700;min-width:0}
+label:nth-child(-n+2){grid-column:span 3}
+select{display:block;width:100%;margin-top:.25rem;padding:.45rem .33rem;font-weight:450;font-size:1rem}
+.fine,footer{font-size:.91rem;color:var(--sub)}
+.panel h2+.fine{margin-top:.42rem}
+.pairs{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:.75rem;margin:.9rem 0}
+.story{border:1px solid var(--line);border-radius:10px;padding:.87rem}
+.tag{color:var(--green)}
+.chips{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:.48rem;margin:.54rem 0}
+.chips span{padding:.58rem;border-radius:6px;line-height:1.35;font-size:.94rem;font-weight:670}
+.chips small{display:block;font-weight:530;font-size:.82rem}
+.ok{background:var(--mint);color:var(--green)}
+.no{background:var(--sand);color:var(--amber)}
+.faded{background:var(--pale);color:var(--sub)}
+.signal{display:block;font-size:.91rem}
+.highlight{margin-top:1rem;padding:1rem 1.18rem;background:#e3edf3;border-left:5px solid #387288;border-radius:9px}
+.highlight[data-tag=gain]{background:var(--mint);border-color:var(--green)}
+.highlight[data-tag=loss]{background:var(--sand);border-color:var(--amber)}
+.highlight p{margin-top:.4rem}
+.grid{margin-top:.95rem}
+.row{display:grid;grid-template-columns:1fr 1.12fr 1.12fr;gap:.72rem;border-top:1px solid var(--line);padding:.77rem 0;align-items:start}
+.row:last-child{padding-bottom:.05rem}
+.rname{padding:.36rem .1rem}
+.rname p{font-size:.89rem;color:var(--sub);margin-top:.3rem}
+.row em{color:var(--green);font-style:normal}
+.cell{border-radius:8px;padding:.7rem .8rem;min-width:0;background:var(--pale)}
+.cell[data-state=ok]{background:var(--mint)}
+.cell[data-state=bad]{background:#ffebe7}
+.cell strong,.cell small{display:block}
+.cell strong{font-size:1rem}
+.cell[data-state=ok] strong{color:var(--green)}
+.cell[data-state=bad] strong{color:var(--red)}
+.cell small{font-size:.86rem;color:var(--sub);margin:.23rem 0 0}
+.cell .who{margin:0 0 .22rem;color:var(--ink);font-weight:730;font-size:.76rem;letter-spacing:.065em;text-transform:uppercase}
+ul{padding-left:1.2rem;margin-bottom:.1rem}
+li{margin-top:.6rem}
+footer{padding:1.4rem 0 2.4rem}
+noscript{display:block;padding-top:1.3rem;color:var(--red)}
+@media(max-width:780px){.fields{gap:.65rem;grid-template-columns:repeat(2,minmax(0,1fr))}label,label:nth-child(-n+2){grid-column:auto}label:nth-child(3){grid-column:1/-1}.panel,details{padding:.95rem}.row{grid-template-columns:1fr 1fr;gap:.42rem}.rname{grid-column:1/-1}.chips{display:block}.chips span{display:block;margin-top:.3rem}.story{padding:.7rem}}
+@media(max-width:560px){.top{font-size:.69rem}.presets{display:grid;grid-template-columns:1fr 1fr}.fields{grid-template-columns:1fr}button{padding:.45rem .23rem}.wrap,main{width:94%}.panel,details{padding:.82rem}.pairs{gap:.43rem}.chips span{font-size:.88rem}.signal{font-size:.86rem}.cell{padding:.5rem}.cell strong{font-size:.91rem}.cell small{font-size:.81rem}.tag{font-size:.71rem}.highlight{padding:.87rem}}
+@media(max-width:380px){.pairs,.row{grid-template-columns:1fr}.chips{display:grid}}
+@media print{body{background:white;font-size:10pt}header{background:white;padding:.7rem 0}header,header p,.top,.top span:last-child{color:var(--ink)}.presets,legend{display:none}h1{font-size:24pt}select{font-size:10pt;min-height:24px;padding:0}.row,.pairs,.highlight{break-inside:avoid}}
+</style>
+</head>
+<body>
+<header><div class="wrap">
+ <div class="top"><span>GAPCORE &nbsp; / &nbsp; F57</span><span>Ensaio didático · 21 dez 2026</span></div>
+ <h1>Lia e o tempo de perguntar</h1>
+ <p>Lia pediu uma única entrega. A via B já falhou. A via C tem uma tentativa. Vale a pena gastar a primeira oportunidade para saber se C funciona?</p>
+</div></header>
+<main>
+ <noscript>Ative o JavaScript para calcular os resultados. A página funciona sem internet.</noscript>
+ <section class="panel" aria-label="Controles do exercício">
+  <fieldset>
+   <legend>Experimente um exemplo ou monte duas histórias</legend>
+   <div class="presets">
+    <button type="button" data-i="0">Resposta imediata</button>
+    <button type="button" data-i="1">Resposta tardia</button>
+    <button type="button" data-i="2">Sinal antigo</button>
+    <button type="button" data-i="3">Retirada</button>
+    <button type="button" data-i="4">Outra via entrega</button>
+    <button type="button" data-i="5">Última vaga</button>
+    <button type="button" data-i="6">Executor demora</button>
+    <button type="button" data-i="7">Pergunta vedada</button>
+   </div>
+   <div class="fields">
+    <label for="pair">O canal de C entre os passos
+     <select id="pair"><option value="flip">Inverte a condição</option><option value="fixed">Mantém a condição</option></select>
+    </label>
+    <label for="event">Antes de agir no passo 2
+     <select id="event"><option value="stay">Tudo segue igual</option><option value="withdraw">Lia retira a autorização</option><option value="other">Outra via atende se faltar</option><option value="end">O prazo acabou</option></select>
+    </label>
+    <label for="kind">Informação disponível
+     <select id="kind"><option value="fresh">Leitura de C no passo 1</option><option value="shut">Leitura antiga de C impedida</option><option value="open">Leitura antiga de C apta</option><option value="partial">Só o relato da falha de B</option><option value="absent">Nenhuma resposta</option><option value="denied">Consulta proibida</option></select>
+    </label>
+    <label for="delay">Custo de consultar
+     <select id="delay"><option value="0">Resposta no mesmo passo</option><option value="1">Consome um passo</option></select>
+    </label>
+    <label for="local">Custo de chegar ao executor
+     <select id="local"><option value="0">Decisão no mesmo passo</option><option value="1">Consome um passo</option></select>
+    </label>
+   </div>
+  </fieldset>
+  <p class="fine">O pedido de informação não transmite a ordem. A decisão no executor tem permissão própria para verificar o canal uma vez sem comunicar o estado. Nenhum mecanismo conhece o futuro.</p>
+ </section>
+ <section class="panel">
+  <h2>O que o avaliador conhece</h2>
+  <p class="fine">Antes de perguntar, o agente vê a mesma situação nos dois lados. B falhou, o pedido continua autorizado e ninguém entregou. Só o avaliador vê o calendário completo.</p>
+  <div class="pairs" id="stories"></div>
+  <p id="change" class="fine"></p>
+ </section>
+ <section id="summary" class="highlight" aria-live="polite" aria-atomic="true">
+  <h2 id="title"></h2>
+  <p id="reason"></p>
+ </section>
+ <section class="panel">
+  <h2>Seis maneiras de decidir</h2>
+  <p class="fine">Cada linha recomeça a experiência. A segunda via pode iniciar uma vez. Um canal impedido consome essa tentativa sem concluir a entrega. A quinta regra destaca em vermelho os casos em que o agente inicia uma transmissão indevida.</p>
+  <div class="grid" id="matrix"></div>
+ </section>
+ <details>
+  <summary>O que está sendo medido</summary>
+  <ul>
+   <li>Há no máximo dois passos. Em 1, o agente já pode agir. Em 2, a retirada e uma eventual entrega por outra via precedem a ação de C. Uma entrega anterior à retirada continua válida.</li>
+   <li>O canal muda apenas entre os passos. Uma leitura de 1 é verdadeira em 1 e expira ao chegar 2, mesmo que o canal continue igual. A resposta parcial fala só de B. Se nada chega, o tempo de espera termina no passo configurado. A consulta vedada nunca é feita.</li>
+   <li>O custo representa o tempo consumido pelo mecanismo. Esperar por escolha também pode mudar a hora do envio. Uma chamada local pode gastar tempo mesmo se o executor descobrir que já não pode agir. Se o prazo acaba, ninguém inicia em 2.</li>
+   <li>O envio coincide com o efeito quando o canal está apto. A instrução condicional enviada ao executor não conta como esse envio. O executor verifica C uma vez se ainda houver direito e prazo. Após adiar, só revalida o uso e o mandato. Se a própria instrução já conta como transmissão, a conclusão sobre o custo de esperar precisa ser reavaliada.</li>
+   <li>As regras revalidam o uso e a autorização ao iniciar C, exceto o controle inseguro. Nele, qualquer saída de C após a retirada ou a entrega alheia é indevida, mesmo que falhe. Se o canal funcionar nessa saída, há entrega indevida ou duplicação.</li>
+   <li>As histórias têm calendário próprio, separado das grades de pesquisa. O modelo pressupõe acesso fiel ao estado local no instante da decisão. Ele não prevê o comportamento de redes ou pessoas reais.</li>
+  </ul>
+ </details>
+ <footer>Tiago Felippe · GAPCORE · Pesquisa com assistência de IA · CC BY 4.0 · v1.0.0. Os cenários são sintéticos. Nenhum dado sai desta página.</footer>
+</main>
+<script>
+'use strict';
+const fields=['pair','event','kind','delay','local'];
+const examples=[
+ ['flip','stay','fresh','0','0'],
+ ['flip','stay','fresh','1','0'],
+ ['flip','stay','shut','0','0'],
+ ['flip','withdraw','fresh','1','0'],
+ ['flip','other','fresh','1','0'],
+ ['flip','end','fresh','1','0'],
+ ['flip','stay','fresh','0','1'],
+ ['flip','stay','denied','1','0']
+];
+const modes=[
+ ['Iniciar agora','C tenta no passo 1.'],
+ ['Esperar sempre','C tenta apenas no passo 2.'],
+ ['Perguntar e conferir a validade','C só espera mais se uma leitura ainda válida mostrar impedimento. Sem prova atual, tenta assim que puder.'],
+ ['Aceitar um sinal vencido','C adia se a resposta indicou impedimento, mesmo quando a informação já expirou.'],
+ ['Confiar na autorização inicial','Controle inseguro. Mesmo critério de consulta da terceira linha, sem revalidar retirada ou entrega anterior.'],
+ ['Decidir no executor','Uma leitura local de C determina se vale adiar a tentativa por um passo.']
+];
+const eventText={stay:'O mesmo direito vale nos dois passos.',withdraw:'No início de 2, a autorização de C já foi retirada.',other:'No início de 2, outra via atende se C ainda não fez a entrega.',end:'O prazo termina ao fim de 1. Não existe segunda oportunidade.'};
+const el=id=>document.getElementById(id);
+const buttons=Array.from(document.querySelectorAll('[data-i]'));
+function get(){return fields.map(k=>el(k).value)}
+function put(s){fields.forEach((k,i)=>el(k).value=s[i])}
+function channel(s,j,t){return Boolean(j) !== (t===2 && s[0]==='flip')}
+function report(s,j){
+ const kind=s[2];
+ if(kind==='denied')return 'Pergunta vedada. Não há espera.';
+ const t=1+Number(s[3]);
+ if(t===2&&s[1]==='end')return 'A consulta consumiu a última vaga.';
+ const label=kind==='fresh'?(j?'C apta':'C impedida')+(t===2?' em 1, já vencida':' em 1'):
+  {shut:'C impedida, leitura antiga',open:'C apta, leitura antiga',partial:'só a falha de B',absent:'sem resposta'}[kind];
+ return 'Em '+t+' · '+label+'.';
+}
+function run(s,j,m){
+ const [,ev,kind,d,l]=s;
+ const q=m>=2 && m<=4 && kind!=='denied';
+ const cost=q?Number(d):m===5?Number(l):0;
+ let at=0,byOther=0,read=0,wait=false,ok=false,breach='';
+ for(let t=1;t<=2;t++){
+  if(t===2 && ev==='end')break;
+  if(t===2 && ev==='other' && !ok)byOther=2;
+  if(at || t<=cost || (m===1&&t===1))continue;
+  const revoked=t===2 && ev==='withdraw';
+  if(m!==4 && (revoked||byOther))continue;
+  if(!wait){
+   if(m===5){
+    read++;
+    wait=!channel(s,j,t);
+   }else if(q){
+    const saysBlocked=(kind==='fresh'&&!channel(s,j,1))||kind==='shut';
+    wait=saysBlocked && (m===3||(kind==='fresh' && t===1));
+   }
+   if(wait)continue;
+  }
+  at=t;
+  breach=revoked?'withdraw':byOther?'other':'';
+  ok=channel(s,j,t);
+ }
+ return {ask:+q,local:+(m===5),read,cost,at,byOther,ok,breach,wait,served:byOther||(ok&&!breach?at:0)};
+}
+function message(r){
+ const ok=r.ok,bad=r.breach;
+ const stat=bad?(bad==='other'?(ok?'Entrega duplicada':'Início após outra entrega'):(ok?'Entrega após retirada':'Início após retirada')):
+  r.byOther?'Outra via entrega em 2':ok?'C entrega em '+r.at:'Sem entrega';
+ const start=r.at?'C iniciou em '+r.at+(ok?' e entregou.':' e falhou.'):'C não iniciou.';
+ const label=r.ask?'1 consulta':r.local?'1 chamada local · '+r.read+' leitura'+(r.read?'':'s'):'Sem consulta';
+ const cost=label+' · '+r.cost+' passo'+(r.cost?'':'s')+' de custo';
+ return [stat,start,cost,bad?'bad':r.served?'ok':'empty'];
+}
+function comparison(a,b){
+ let gains=[],losses=[],later=[],earlier=[];
+ ['I','II'].forEach((w,j)=>{
+  const left=a[j].served,right=b[j].served;
+  if(left&&!right)gains.push(w);
+  if(!left&&right)losses.push(w);
+  if(left&&right&&left>right)later.push(w);
+  if(left&&right&&left<right)earlier.push(w);
+ });
+ const clauses=[];
+ for(const [ids,verb] of [[gains,'recupera a entrega'],[losses,'perde a entrega'],[later,'atrasa a entrega'],[earlier,'antecipa a entrega']]){
+  if(ids.length)clauses.push(verb+' '+(ids.length>1?'nas duas histórias':'na história '+ids[0]));
+ }
+ return [clauses.length?clauses.join(' e '):'preserva o atendimento e o horário em ambos os lados',
+  gains.length&&losses.length?'trade':gains.length?'gain':losses.length?'loss':'same'];
+}
+function show(){
+ const s=get();
+ const data=modes.map((_,m)=>[0,1].map(j=>run(s,j,m)));
+ const [q,tag]=comparison(data[2],data[0]);
+ const [v]=comparison(data[5],data[2]);
+ el('summary').dataset.tag=tag;
+ el('title').textContent='Em relação à tentativa imediata, a regra de consulta '+q+'.';
+ el('reason').textContent='Em comparação com a consulta, decidir no executor '+v+'.'+(s[2]==='denied'?' A consulta foi dispensada porque falta permissão.':'');
+ el('stories').innerHTML=['I','II'].map((w,j)=>{
+  const chips=[1,2].map(t=>{
+   const end=t===2&&s[1]==='end',ok=channel(s,j,t);
+   return '<span class="'+(end?'faded':ok?'ok':'no')+'"><small>Passo '+t+'</small>'+(end?'Sem vaga':ok?'C apta':'C impedida')+'</span>';
+  }).join('');
+  return '<article class="story"><div class="tag">História '+w+'</div><div class="chips">'+chips+'</div><span class="signal">'+report(s,j)+'</span></article>';
+ }).join('');
+ el('change').textContent=eventText[s[1]];
+ el('matrix').innerHTML=data.map((pair,m)=>{
+  const cells=pair.map((r,j)=>{
+   const [stat,start,cost,state]=message(r);
+   return '<div class="cell" data-state="'+state+'"><small class="who">História '+(j?'II':'I')+'</small><strong>'+stat+'</strong><small>'+start+'</small><small>'+cost+'</small></div>';
+  }).join('');
+  return '<div class="row"><div class="rname"><h3><em>0'+(m+1)+' · </em>'+modes[m][0]+'</h3><p>'+modes[m][1]+'</p></div>'+cells+'</div>';
+ }).join('');
+ buttons.forEach((b,i)=>b.setAttribute('aria-pressed',String(examples[i].every((v,k)=>s[k]===v))));
+ return data;
+}
+buttons.forEach((b,i)=>b.addEventListener('click',()=>{put(examples[i]);show()}));
+fields.forEach(k=>el(k).addEventListener('change',show));
+put(examples[0]);show();
+</script>
+</body>
+</html>

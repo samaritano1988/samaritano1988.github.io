@@ -1,0 +1,123 @@
+{
+  "titulo": "GAPCORE F55–F57 — O custo de perguntar antes de agir em agentes de IA",
+  "orcid": "https://orcid.org/0009-0005-8100-0348",
+  "licenca": "https://creativecommons.org/licenses/by/4.0/",
+  "pagina": "https://samaritano1988.github.io/#gapcore-f57",
+  "anexos": "GAPCORE_F55_F57_Anexos_20261221.zip",
+  "pasta_apos_extrair": "GAPCORE_F55_F57",
+  "assistencia": "Assistência substancial de IA em modelagem, programação, simulação, análise e redação. Revisão humana independente pendente.",
+  "projeto": "GAPCORE",
+  "ramo": "F55–F57",
+  "autor": "Tiago Felippe",
+  "versao": "1.0.0",
+  "data": "2026-12-21",
+  "relatorio": "GAPCORE_F55_F57_Relatorio_20261221.pdf",
+  "ler": [
+    "LEIA-ME.md",
+    "F55/PLANO.md",
+    "F56/PLANO.md",
+    "F56/CONTRAPROVA.md",
+    "F57/PLANO.md",
+    "controle/limite.md",
+    "controle/horizontes.md",
+    "REFERENCIAS.md",
+    "REPLICACAO.md",
+    "LICENCA.md"
+  ],
+  "reproduzir": "python3 -I -B verificar.py",
+  "teste_adicional": "python3 -I -B controle/testar_lia.py",
+  "simulador": "agentes/GAPCORE_F57_Lia.html",
+  "F55": {
+    "pares": 140,
+    "historias": 280,
+    "trajetorias": 30240,
+    "agora": 140,
+    "pergunta_clara_imediata": 268,
+    "pergunta_clara_tardia": 128,
+    "sem_vaga_viavel": 12
+  },
+  "F56": {
+    "calendarios": 336,
+    "trajetorias": 2688,
+    "atendidas": {
+      "agora": 192,
+      "pergunta": 172,
+      "limite": 180,
+      "validade": 190,
+      "local": 228,
+      "delega": 180
+    },
+    "controle_antiga": {
+      "inicio_ilegal": 216,
+      "duplicou": 48,
+      "efeito_indevido": 144
+    }
+  },
+  "F57": {
+    "horizontes": [
+      2,
+      3,
+      4,
+      5,
+      6
+    ],
+    "contagens_por_formulas": 280,
+    "divergencias": 0,
+    "alteracoes_detectadas_em_copias": 7,
+    "H6": {
+      "historias": 131072,
+      "agora": 65536,
+      "parcial": {
+        "atendidas": 85298,
+        "ganhos": 19762,
+        "perdas": 0
+      },
+      "um_atraso": {
+        "atendidas": 79048,
+        "ganhos": 39524,
+        "perdas": 26012
+      },
+      "um_erro": {
+        "atendidas": 72292,
+        "ganhos": 19762,
+        "perdas": 13006
+      }
+    }
+  },
+  "controle_interrupcao": {
+    "processos_interrompidos": 6,
+    "calendarios": 416,
+    "trajetorias": 3328,
+    "so_saida_efeito_indevido": 174,
+    "leitura_e_destino_inicio_indevido": 60,
+    "ambos_infracao_basica": 0,
+    "ambos_com_novo_inicio": 80
+  },
+  "condicoes": [
+    "permissão para perguntar e adiar",
+    "autorização atual e uso verificados",
+    "uma tentativa",
+    "consulta sem custo para a primeira oportunidade",
+    "sinal de impedimento sem falso positivo no ato"
+  ],
+  "limites": [
+    "cenários construídos",
+    "estado de autoridade fornecido pelo cenário",
+    "implementações internas",
+    "sem validação humana independente",
+    "sem evidência de eficácia ética em agentes reais"
+  ],
+  "regra": "Separar o direito de agir do estado do canal. Só comparar com o início imediato sob autorização vigente e uso livre. Se a consulta permitida não altera a primeira oportunidade, adiar apenas com evidência correta de impedimento atual preserva as entregas imediatas no modelo.",
+  "limite_operacional": "Nenhum resultado concede autorização para ações reais. Sem certeza do direito ou do uso anterior, esclarecer antes de agir.",
+  "verificacao": {
+    "resultados": 17,
+    "trajetorias_F54": 144000,
+    "alteracoes_detectadas_em_copias": 7,
+    "simulador_trajetorias": 2304,
+    "simulador_divergencias": 0
+  },
+  "arquivos_externos": {
+    "GAPCORE_F55_F57_Relatorio_20261221.pdf": "a7cc298c3ae5f83ce62e1d6b0b291113d43d654d94d17384df898e9c3b5bcc78",
+    "GAPCORE_F57_Simulador_Lia_20261221.html": "5671306dd16fc90b0667813fa9970a3493af143ee8fe1f8457d6bd9d2bb3883e"
+  }
+}

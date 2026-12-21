@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0.0",
-  "updated": "2026-12-19",
+  "updated": "2026-12-21",
   "author": "Tiago Felippe",
   "orcid": "0009-0005-8100-0348",
   "orcid_url": "https://orcid.org/0009-0005-8100-0348",
@@ -766,5 +766,38 @@
     "doi": "10.5281/zenodo.25410902",
     "record_url": "https://zenodo.org/records/25410902",
     "deposit_status": "PUBLISHED"
+  },
+  "research_report_f55_f57": {
+    "title": "GAPCORE F55–F57 — O custo de perguntar antes de agir em agentes de IA",
+    "author": "Tiago Felippe",
+    "language": "pt-BR",
+    "version": "1.0.0",
+    "date": "2026-12-21",
+    "license": "CC BY 4.0",
+    "license_url": "https://creativecommons.org/licenses/by/4.0/",
+    "url": "https://samaritano1988.github.io/#gapcore-f57",
+    "classification": "exploratory technical report",
+    "files": [
+      {
+        "url": "https://samaritano1988.github.io/gapcore-f57/GAPCORE_F55_F57_Relatorio_20261221.pdf",
+        "sha256": "a7cc298c3ae5f83ce62e1d6b0b291113d43d654d94d17384df898e9c3b5bcc78",
+        "bytes": 95738
+      },
+      {
+        "url": "https://samaritano1988.github.io/gapcore-f57/GAPCORE_F55_F57_Protocolo_20261221.json",
+        "sha256": "b52aceda7e9bee98fd1d7fba6ccab800a48ee041ff4a2a4285363cc873300b66",
+        "bytes": 3800
+      },
+      {
+        "url": "https://samaritano1988.github.io/gapcore-f57/GAPCORE_F55_F57_Anexos_20261221.zip",
+        "sha256": "aba431ea24ab0cc9331331d4424dedeb322dfa80a10db3d69d1e1fcc1421ee2b",
+        "bytes": 1347230
+      },
+      {
+        "url": "https://samaritano1988.github.io/gapcore-f57/GAPCORE_F57_Simulador_Lia_20261221.html",
+        "sha256": "5671306dd16fc90b0667813fa9970a3493af143ee8fe1f8457d6bd9d2bb3883e",
+        "bytes": 16919
+      }
+    ]
   }
 }

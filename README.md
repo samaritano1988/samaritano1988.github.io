@@ -1,13 +1,13 @@
 # Tiago Felippe — página de pesquisa
 
-Site estático bilíngue de Tiago Felippe, pesquisador independente, com trajetória, catálogo de 30 registros públicos no Zenodo e links DOI.
+Site estático bilíngue de Tiago Felippe, pesquisador independente, com trajetória, catálogo de 31 registros públicos no Zenodo e links DOI.
 
 **Site:** https://samaritano1988.github.io/  
 **ORCID:** https://orcid.org/0009-0005-8100-0348
 
 ## GAPCORE · Signos verbais e IA · 22 de dezembro de 2026
 
-**Tiago Felippe (2026). [Signos verbais e IA em português. Finalidade, medição e atribuição de fonte em oito histórias](https://samaritano1988.github.io/#gapcore-signos).** Artigo metodológico exploratório, v1.0.0. [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/).
+**Tiago Felippe (2026). [Signos verbais e IA em português. Finalidade, medição e atribuição de fonte em oito histórias](https://samaritano1988.github.io/#gapcore-signos).** Preprint metodológico exploratório, v1.0.0. [DOI 10.5281/zenodo.25534959](https://doi.org/10.5281/zenodo.25534959) · [Zenodo](https://zenodo.org/records/25534959). [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/).
 
 - [Artigo em português](gapcore-signos/GAPCORE_Signos_Artigo_20261222.pdf)
 - [Por que estudar signos verbais com IAs e onde podemos chegar?](gapcore-signos/GAPCORE_Por_que_estudar_signos_verbais_com_IAs.pdf)
@@ -65,10 +65,10 @@ Ao reutilizar, cite Tiago Felippe, a versão e a fonte, indique a licença e sin
 
 ## Conteúdo
 
-- `index.html`: conteúdo completo em português e inglês, inclusive os 30 registros; os links permanecem disponíveis sem JavaScript.
+- `index.html`: conteúdo completo em português e inglês, inclusive os 31 registros; os links permanecem disponíveis sem JavaScript.
 - `styles.css`: apresentação responsiva e estilos de impressão.
 - `script.js`: seleção de idioma, busca e filtro por etapa.
-- `publications.json` reúne os metadados do catálogo, da ficha E13 e do relatório F55–F57.
+- `publications.json` reúne os metadados do catálogo, da ficha E13, do relatório F55–F57 e do preprint sobre signos verbais.
 - `.nojekyll`: publicação direta dos arquivos estáticos no GitHub Pages.
 
 O site não exige dependências, etapa de compilação, chaves de API ou serviços pagos. Para publicação no GitHub Pages, usar a raiz `/` da branch `main`.
@@ -80,7 +80,7 @@ Conteúdo conferido com a retrospectiva crítica e o manifesto publicados em 26 
 - https://doi.org/10.5281/zenodo.23664969
 - https://doi.org/10.5281/zenodo.23664997
 
-O catálogo reúne 24 registros históricos examinados na retrospectiva, os dois trabalhos acima, o relato técnico e o adendo de novembro, a ficha técnica E13 e o relatório F55–F57 de dezembro de 2026. Depósitos não equivalem a estudos independentes. As descrições são notas editoriais de leitura, e as categorias do site não substituem os metadados oficiais do Zenodo. Títulos originais são preservados nos dois idiomas.
+O catálogo reúne 24 registros históricos examinados na retrospectiva, os dois trabalhos acima, o relato técnico e o adendo de novembro, a ficha técnica E13, o relatório F55–F57 e o preprint sobre signos verbais de dezembro de 2026. Depósitos não equivalem a estudos independentes. As descrições são notas editoriais de leitura, e as categorias do site não substituem os metadados oficiais do Zenodo. Títulos originais são preservados nos dois idiomas.
 
 Ao atualizar uma publicação, manter `index.html` e `publications.json` consistentes. Atualizar a data visível e `sitemap.xml` quando pertinente. As licenças de cada publicação e de seus arquivos devem ser consultadas no registro correspondente do Zenodo.
 

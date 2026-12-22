@@ -1,17 +1,17 @@
 {
   "schema_version": "1.0.0",
-  "updated": "2026-12-21",
+  "updated": "2026-12-22",
   "author": "Tiago Felippe",
   "orcid": "0009-0005-8100-0348",
   "orcid_url": "https://orcid.org/0009-0005-8100-0348",
   "counts": {
-    "records": 30,
+    "records": 31,
     "historical_records_reviewed": 24,
-    "new_highlighted_records": 6
+    "new_highlighted_records": 7
   },
   "scope": {
-    "pt": "30 registros selecionados no Zenodo, incluindo 24 históricos, a retrospectiva e o manifesto de outubro, duas publicações de novembro, a ficha E13 e o relatório F55–F57 de dezembro de 2026. Alguns depósitos compartilham arquivos.",
-    "en": "30 selected Zenodo records, including 24 historical records, the October retrospective and manifesto, two November publications, the E13 brief and the F55–F57 report of December 2026. Some deposits share files."
+    "pt": "31 registros selecionados no Zenodo, incluindo 24 históricos, a retrospectiva e o manifesto de outubro, duas publicações de novembro e três de dezembro de 2026. Alguns depósitos compartilham arquivos.",
+    "en": "31 selected Zenodo records, including 24 historical records, the October retrospective and manifesto, two November publications and three from December 2026. Some deposits share files."
   },
   "classification_note": {
     "pt": "As categorias organizam a leitura deste site e não substituem os tipos de recurso ou metadados oficiais no Zenodo. Os títulos originais foram preservados.",
@@ -62,6 +62,26 @@
     }
   ],
   "records": [
+    {
+      "doi": "10.5281/zenodo.25534959",
+      "title": "GAPCORE — Signos verbais e IA em português. Finalidade, medição e atribuição de fonte em oito histórias",
+      "publication_date": "2026-12-22",
+      "stage": "gapcore",
+      "kind": {
+        "pt": "Preprint",
+        "en": "Preprint"
+      },
+      "description": {
+        "pt": "Nove variantes GPT resolveram os 144 itens sintéticos na modalidade separada. Uma regra adaptada aos exemplos também acertou todos os itens.",
+        "en": "Nine GPT variants matched all 144 synthetic items in the structured format. A rule tailored to the examples also matched every item."
+      },
+      "featured": true,
+      "reviewed_in_retrospective": false,
+      "examined_version": "1.0.0",
+      "id": "25534959",
+      "doi_url": "https://doi.org/10.5281/zenodo.25534959",
+      "url": "https://zenodo.org/records/25534959"
+    },
     {
       "doi": "10.5281/zenodo.25486208",
       "title": "GAPCORE F55–F57 — O custo de perguntar antes de agir em agentes de IA",
@@ -821,6 +841,37 @@
     ],
     "doi": "10.5281/zenodo.25486208",
     "record_url": "https://zenodo.org/records/25486208",
+    "deposit_status": "PUBLISHED"
+  },
+  "preprint_signos": {
+    "title": "GAPCORE — Signos verbais e IA em português. Finalidade, medição e atribuição de fonte em oito histórias",
+    "author": "Tiago Felippe",
+    "language": "pt-BR",
+    "version": "1.0.0",
+    "date": "2026-12-22",
+    "license": "CC BY 4.0",
+    "license_url": "https://creativecommons.org/licenses/by/4.0/",
+    "url": "https://samaritano1988.github.io/#gapcore-signos",
+    "classification": "exploratory preprint",
+    "files": [
+      {
+        "url": "https://samaritano1988.github.io/gapcore-signos/GAPCORE_Signos_Artigo_20261222.pdf",
+        "sha256": "83488d65b68218b1043c51ae1e35bdbddd49ffbbe3dd5767d30113da08fc1ca0",
+        "bytes": 99498
+      },
+      {
+        "url": "https://samaritano1988.github.io/gapcore-signos/GAPCORE_Por_que_estudar_signos_verbais_com_IAs.pdf",
+        "sha256": "faf493195fd5013c7138965d776bf9af2e85e1702bc53d959033a48c9bbe8efa",
+        "bytes": 88494
+      },
+      {
+        "url": "https://samaritano1988.github.io/gapcore-signos/GAPCORE_Signos_Dados_e_Codigo_20261222.zip",
+        "sha256": "160c64d4c90c91b078c7d17233044b0adb6951d7b3ced9d89d33885fe7b065b2",
+        "bytes": 23601
+      }
+    ],
+    "doi": "10.5281/zenodo.25534959",
+    "record_url": "https://zenodo.org/records/25534959",
     "deposit_status": "PUBLISHED"
   }
 }

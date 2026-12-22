@@ -5,6 +5,18 @@ Site estático bilíngue de Tiago Felippe, pesquisador independente, com trajet�
 **Site:** https://samaritano1988.github.io/  
 **ORCID:** https://orcid.org/0009-0005-8100-0348
 
+## GAPCORE · Signos verbais e IA · 22 de dezembro de 2026
+
+**Tiago Felippe (2026). [Signos verbais e IA em português. Finalidade, medição e atribuição de fonte em oito histórias](https://samaritano1988.github.io/#gapcore-signos).** Artigo metodológico exploratório, v1.0.0. [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/).
+
+- [Artigo em português](gapcore-signos/GAPCORE_Signos_Artigo_20261222.pdf)
+- [Por que estudar signos verbais com IAs e onde podemos chegar?](gapcore-signos/GAPCORE_Por_que_estudar_signos_verbais_com_IAs.pdf)
+- [Suplemento público com dados, instruções e código](gapcore-signos/GAPCORE_Signos_Dados_e_Codigo_20261222.zip)
+
+Nove variantes GPT acertaram 96 itens na modalidade direta e 144 na separada, por variante. Uma regra adaptada aos exemplos também acertou 144/144. Os itens derivam de oito histórias sintéticas. O estudo não demonstra ganho do software GAPCORE. Houve assistência substancial de IA no desenho, na execução, no código, na análise e na redação. Sem revisão por pares ou validação humana independente.
+
+Para recalcular, extraia o ZIP e execute `python -I -B verificar.py` com Python 3.12 na pasta extraída. A verificação usa a biblioteca padrão e não realiza inferências.
+
 ## GAPCORE · F55–F57 · 21 de dezembro de 2026
 
 **Tiago Felippe (2026). [GAPCORE F55–F57 — O custo de perguntar antes de agir em agentes de IA](https://samaritano1988.github.io/#gapcore-f57).** Relatório técnico exploratório, v1.0.0. [DOI 10.5281/zenodo.25486208](https://doi.org/10.5281/zenodo.25486208) · [Zenodo](https://zenodo.org/records/25486208). [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/).

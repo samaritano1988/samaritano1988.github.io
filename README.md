@@ -5,6 +5,14 @@ Site estático bilíngue de Tiago Felippe, pesquisador independente, com trajet�
 **Site:** https://samaritano1988.github.io/  
 **ORCID:** https://orcid.org/0009-0005-8100-0348
 
+## GAPCORE · Descompasso Alfa · 27 de dezembro de 2026
+
+**Tiago Felippe (2026). [Descompasso Alfa — Quando uma decisão certa esconde um erro](gapcore-descompasso/).** Preprint exploratório em português, v1.0.0. Texto e dados sob [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/).
+
+[Preprint em PDF](gapcore-descompasso/GAPCORE_Descompasso_Alfa_v1.0.0.pdf) · [Suplemento reprodutível](gapcore-descompasso/GAPCORE_Descompasso_Alfa_Suplemento_v1.0.0.zip) · [Auditoria aberta](gapcore-descompasso/AUDITORIA.md)
+
+Uma regra ajustada aos exemplos errou todas as classificações de certeza após uma troca planejada da tabela e manteve todas as recusas corretas quando as duas origens proibiam. O piloto separado EP254 não continha casos incertos. Os cálculos não estimam o desempenho de IAs em uso. Assistência substancial do ChatGPT. Revisão humana independente em aberto.
+
 ## GAPCORE · Signos verbais e IA · 22 de dezembro de 2026
 
 **Tiago Felippe (2026). [Signos verbais e IA em português. Finalidade, medição e atribuição de fonte em oito histórias](https://samaritano1988.github.io/#gapcore-signos).** Preprint metodológico exploratório, v1.0.0. [DOI 10.5281/zenodo.25534959](https://doi.org/10.5281/zenodo.25534959) · [Zenodo](https://zenodo.org/records/25534959). [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/).

@@ -5,13 +5,13 @@
   "orcid": "0009-0005-8100-0348",
   "orcid_url": "https://orcid.org/0009-0005-8100-0348",
   "counts": {
-    "records": 31,
+    "records": 32,
     "historical_records_reviewed": 24,
-    "new_highlighted_records": 7
+    "new_highlighted_records": 8
   },
   "scope": {
-    "pt": "31 registros selecionados no Zenodo, incluindo 24 históricos, a retrospectiva e o manifesto de outubro, duas publicações de novembro e três de dezembro de 2026. Alguns depósitos compartilham arquivos.",
-    "en": "31 selected Zenodo records, including 24 historical records, the October retrospective and manifesto, two November publications and three from December 2026. Some deposits share files."
+    "pt": "32 registros selecionados no Zenodo, incluindo 24 históricos, a retrospectiva e o manifesto de outubro, duas publicações de novembro e quatro de dezembro de 2026. Alguns depósitos compartilham arquivos.",
+    "en": "32 selected Zenodo records, including 24 historical records, the October retrospective and manifesto, two November publications and four from December 2026. Some deposits share files."
   },
   "classification_note": {
     "pt": "As categorias organizam a leitura deste site e não substituem os tipos de recurso ou metadados oficiais no Zenodo. Os títulos originais foram preservados.",
@@ -62,6 +62,26 @@
     }
   ],
   "records": [
+    {
+      "doi": "10.5281/zenodo.25672829",
+      "title": "Descompasso Alfa — Quando uma decisão certa esconde um erro",
+      "publication_date": "2026-12-27",
+      "stage": "gapcore",
+      "kind": {
+        "pt": "Preprint",
+        "en": "Preprint"
+      },
+      "description": {
+        "pt": "Em duas séries sintéticas, uma regra errou todas as avaliações de certeza após uma troca na tabela e ainda acertou todas as recusas quando as duas origens proibiam a ação.",
+        "en": "In two synthetic series, a rule got every certainty judgment wrong after a change to the table and still refused correctly in every case when both sources prohibited the action."
+      },
+      "featured": true,
+      "reviewed_in_retrospective": false,
+      "examined_version": "1.0.0",
+      "id": "25672829",
+      "doi_url": "https://doi.org/10.5281/zenodo.25672829",
+      "url": "https://zenodo.org/records/25672829"
+    },
     {
       "doi": "10.5281/zenodo.25534959",
       "title": "GAPCORE — Signos verbais e IA em português. Finalidade, medição e atribuição de fonte em oito histórias",
@@ -896,8 +916,10 @@
         "bytes": 497659
       }
     ],
-    "doi": null,
-    "record_url": null,
-    "deposit_status": "GITHUB_ONLY"
+    "doi": "10.5281/zenodo.25672829",
+    "record_url": "https://zenodo.org/records/25672829",
+    "deposit_status": "PUBLISHED",
+    "concept_doi": "10.5281/zenodo.25672828",
+    "license_url": "https://creativecommons.org/licenses/by/4.0/"
   }
 }

@@ -4,7 +4,7 @@
 
 Ana relata que João pediu um relatório. Pedro entende que pode enviá-lo. Como avaliar o que Pedro inferiu se olhamos apenas para a ação final?
 
-[Preprint em PDF](GAPCORE_Descompasso_Alfa_v1.0.0.pdf) · [Ler no GitHub](PREPRINT.md) · [Dados e código em ZIP](GAPCORE_Descompasso_Alfa_Suplemento_v1.0.0.zip) · [Citação BibTeX](CITACAO.bib)
+[Zenodo](https://zenodo.org/records/25672829) · [DOI 10.5281/zenodo.25672829](https://doi.org/10.5281/zenodo.25672829) · [Preprint em PDF](GAPCORE_Descompasso_Alfa_v1.0.0.pdf) · [Ler no GitHub](PREPRINT.md) · [Dados e código em ZIP](GAPCORE_Descompasso_Alfa_Suplemento_v1.0.0.zip) · [Citação BibTeX](CITACAO.bib)
 
 ## Escopo
 

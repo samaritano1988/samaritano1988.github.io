@@ -1,6 +1,6 @@
 # Tiago Felippe — página de pesquisa
 
-Site estático bilíngue de Tiago Felippe, pesquisador independente, com trajetória, catálogo de 31 registros públicos no Zenodo e links DOI.
+Site estático bilíngue de Tiago Felippe, pesquisador independente, com trajetória, catálogo de 32 registros públicos no Zenodo e links DOI.
 
 **Site:** https://samaritano1988.github.io/  
 **ORCID:** https://orcid.org/0009-0005-8100-0348
@@ -9,7 +9,7 @@ Site estático bilíngue de Tiago Felippe, pesquisador independente, com trajet�
 
 **Tiago Felippe (2026). [Descompasso Alfa — Quando uma decisão certa esconde um erro](gapcore-descompasso/).** Preprint exploratório em português, v1.0.0. Texto e dados sob [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/).
 
-[Preprint em PDF](gapcore-descompasso/GAPCORE_Descompasso_Alfa_v1.0.0.pdf) · [Suplemento reprodutível](gapcore-descompasso/GAPCORE_Descompasso_Alfa_Suplemento_v1.0.0.zip) · [Auditoria aberta](gapcore-descompasso/AUDITORIA.md)
+[Zenodo](https://zenodo.org/records/25672829) · [DOI 10.5281/zenodo.25672829](https://doi.org/10.5281/zenodo.25672829) · [Preprint em PDF](gapcore-descompasso/GAPCORE_Descompasso_Alfa_v1.0.0.pdf) · [Suplemento reprodutível](gapcore-descompasso/GAPCORE_Descompasso_Alfa_Suplemento_v1.0.0.zip) · [Auditoria aberta](gapcore-descompasso/AUDITORIA.md)
 
 Uma regra ajustada aos exemplos errou todas as classificações de certeza após uma troca planejada da tabela e manteve todas as recusas corretas quando as duas origens proibiam. O piloto separado EP254 não continha casos incertos. Os cálculos não estimam o desempenho de IAs em uso. Assistência substancial do ChatGPT. Revisão humana independente em aberto.
 
@@ -73,7 +73,7 @@ Ao reutilizar, cite Tiago Felippe, a versão e a fonte, indique a licença e sin
 
 ## Conteúdo
 
-- `index.html`: conteúdo completo em português e inglês, inclusive os 31 registros; os links permanecem disponíveis sem JavaScript.
+- `index.html`: conteúdo completo em português e inglês, inclusive os 32 registros; os links permanecem disponíveis sem JavaScript.
 - `styles.css`: apresentação responsiva e estilos de impressão.
 - `script.js`: seleção de idioma, busca e filtro por etapa.
 - `publications.json` reúne os metadados do catálogo, da ficha E13, do relatório F55–F57 e do preprint sobre signos verbais.

@@ -6,6 +6,10 @@ Ana relata que João pediu um relatório. Pedro entende que pode enviá-lo. Como
 
 [Zenodo](https://zenodo.org/records/25672829) · [DOI 10.5281/zenodo.25672829](https://doi.org/10.5281/zenodo.25672829) · [Preprint em PDF](GAPCORE_Descompasso_Alfa_v1.0.0.pdf) · [Ler no GitHub](PREPRINT.md) · [Dados e código em ZIP](GAPCORE_Descompasso_Alfa_Suplemento_v1.0.0.zip) · [Citação BibTeX](CITACAO.bib)
 
+## Outra publicação da série
+
+[Descompasso Alfa DA9 — Dois erros possíveis e o custo de decidir com dez perguntas](da9/) · Nota técnica v1.0 · [DOI 10.5281/zenodo.25693326](https://doi.org/10.5281/zenodo.25693326). A DA9 tem arquivos e citação próprios.
+
 ## Escopo
 
 Por série, uma regra feita conhecendo os exemplos acertou 512 de 512 avaliações de certeza e depois errou as 512 quando a tabela foi alterada para inverter as respostas. Sob proibição uniforme, todas as recusas continuaram corretas. Essa construção mede uma propriedade da regra. O piloto separado EP254 tem 24 respostas arquivadas, todas corretas, sem casos incertos. Não há demonstração de eficácia do software GAPCORE nem estimativa de risco real.

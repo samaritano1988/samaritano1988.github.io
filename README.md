@@ -1,9 +1,15 @@
 # Tiago Felippe — página de pesquisa
 
-Site estático bilíngue de Tiago Felippe, pesquisador independente, com trajetória, catálogo de 32 registros públicos no Zenodo e links DOI.
+Site estático bilíngue de Tiago Felippe, pesquisador independente, com trajetória, catálogo de 33 registros públicos no Zenodo e links DOI.
 
 **Site:** https://samaritano1988.github.io/  
 **ORCID:** https://orcid.org/0009-0005-8100-0348
+
+## GAPCORE · Descompasso Alfa DA9 · 27 de dezembro de 2026
+
+**Tiago Felippe (2026). [GAPCORE — Descompasso Alfa DA9. Dois erros possíveis e o custo de decidir com dez perguntas](gapcore-descompasso/da9/).** Nota técnica em português, v1.0. [DOI 10.5281/zenodo.25693326](https://doi.org/10.5281/zenodo.25693326) · [Zenodo](https://zenodo.org/records/25693326) · [PDF](gapcore-descompasso/da9/GAPCORE_DA9_Nota_Tecnica_20261227_v1.pdf) · [Suplemento](gapcore-descompasso/da9/GAPCORE_DA9_Suplemento_20261227_v1.zip) · [BibTeX](gapcore-descompasso/da9/CITACAO.bib).
+
+Entre 21.006 casos decidíveis do par YZ, uma leitura condicional reduziu de 28 para 16 as abstenções evitáveis da lista B. O limite continuou em dez perguntas. O estudo usa dados sintéticos e teve assistência substancial do ChatGPT. Verificação interna. Texto e dados sob [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) e código sob [MIT](https://opensource.org/license/mit).
 
 ## GAPCORE · Descompasso Alfa · 27 de dezembro de 2026
 
@@ -73,10 +79,10 @@ Ao reutilizar, cite Tiago Felippe, a versão e a fonte, indique a licença e sin
 
 ## Conteúdo
 
-- `index.html`: conteúdo completo em português e inglês, inclusive os 32 registros; os links permanecem disponíveis sem JavaScript.
+- `index.html`: conteúdo completo em português e inglês, inclusive os 33 registros; os links permanecem disponíveis sem JavaScript.
 - `styles.css`: apresentação responsiva e estilos de impressão.
 - `script.js`: seleção de idioma, busca e filtro por etapa.
-- `publications.json` reúne os metadados do catálogo, da ficha E13, do relatório F55–F57 e do preprint sobre signos verbais.
+- `publications.json` reúne os metadados do catálogo, da ficha E13, do relatório F55–F57, dos preprints e da nota técnica DA9.
 - `.nojekyll`: publicação direta dos arquivos estáticos no GitHub Pages.
 
 O site não exige dependências, etapa de compilação, chaves de API ou serviços pagos. Para publicação no GitHub Pages, usar a raiz `/` da branch `main`.

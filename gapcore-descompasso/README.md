@@ -8,7 +8,7 @@ Ana relata que João pediu um relatório. Pedro entende que pode enviá-lo. Como
 
 ## Outros trabalhos da série
 
-[Descompasso Alfa DA10–DA39 — O que a resposta final esconde](da10-39/) · Síntese técnica v1.0.
+[Descompasso Alfa DA10–DA39 — O que a resposta final esconde](da10-39/) · Síntese técnica v1.0 · [DOI 10.5281/zenodo.25730114](https://doi.org/10.5281/zenodo.25730114).
 
 [Descompasso Alfa DA9 — Dois erros possíveis e o custo de decidir com dez perguntas](da9/) · Nota técnica v1.0 · [DOI 10.5281/zenodo.25693326](https://doi.org/10.5281/zenodo.25693326). A DA9 tem arquivos e citação próprios.
 

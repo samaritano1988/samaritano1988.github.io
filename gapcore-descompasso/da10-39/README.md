@@ -2,7 +2,7 @@
 
 **Tiago Felippe** · [ORCID](https://orcid.org/0009-0005-8100-0348) · 28 de dezembro de 2026 · Nota técnica v1.0 · Português
 
-[Nota em PDF](GAPCORE_Descompasso_Alfa_DA10-39_v1.pdf) · [Suplemento em ZIP](GAPCORE_Descompasso_Alfa_DA10-39_Suplemento_v1.zip) · [Citação BibTeX](CITACAO.bib) · [SHA-256](SHA256SUMS)
+[DOI 10.5281/zenodo.25730114](https://doi.org/10.5281/zenodo.25730114) · [Zenodo](https://zenodo.org/records/25730114) · [Nota em PDF](GAPCORE_Descompasso_Alfa_DA10-39_v1.pdf) · [Suplemento em ZIP](GAPCORE_Descompasso_Alfa_DA10-39_Suplemento_v1.zip) · [Citação BibTeX](CITACAO.bib) · [SHA-256](SHA256SUMS)
 
 Em uma comparação do GAPCORE, 160 de 572 entradas mudaram de percurso e todas conservaram a decisão final. Na reanálise de respostas de IA, o gabarito reproduziu a contagem de 120 em 160 pares. A proporção descreve a tarefa e não mede a taxa de erro dos modelos.
 

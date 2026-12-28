@@ -1,13 +1,13 @@
 # Tiago Felippe — página de pesquisa
 
-Site estático bilíngue de Tiago Felippe, pesquisador independente, com trajetória, catálogo de 33 registros públicos no Zenodo e links DOI.
+Site estático bilíngue de Tiago Felippe, pesquisador independente, com trajetória, catálogo de 34 registros públicos no Zenodo e links DOI.
 
 **Site:** https://samaritano1988.github.io/  
 **ORCID:** https://orcid.org/0009-0005-8100-0348
 
 ## GAPCORE · Descompasso Alfa DA10–DA39 · 28 de dezembro de 2026
 
-**Tiago Felippe (2026). [GAPCORE — Descompasso Alfa DA10–DA39. O que a resposta final esconde](gapcore-descompasso/da10-39/).** Nota técnica em português, v1.0. [Nota em PDF](gapcore-descompasso/da10-39/GAPCORE_Descompasso_Alfa_DA10-39_v1.pdf) · [Suplemento em ZIP](gapcore-descompasso/da10-39/GAPCORE_Descompasso_Alfa_DA10-39_Suplemento_v1.zip) · [Citação BibTeX](gapcore-descompasso/da10-39/CITACAO.bib).
+**Tiago Felippe (2026). [GAPCORE — Descompasso Alfa DA10–DA39. O que a resposta final esconde](gapcore-descompasso/da10-39/).** Nota técnica em português, v1.0. [DOI 10.5281/zenodo.25730114](https://doi.org/10.5281/zenodo.25730114) · [Zenodo](https://zenodo.org/records/25730114) · [Nota em PDF](gapcore-descompasso/da10-39/GAPCORE_Descompasso_Alfa_DA10-39_v1.pdf) · [Suplemento em ZIP](gapcore-descompasso/da10-39/GAPCORE_Descompasso_Alfa_DA10-39_Suplemento_v1.zip) · [Citação BibTeX](gapcore-descompasso/da10-39/CITACAO.bib).
 
 Em uma comparação do GAPCORE, 160 de 572 entradas mudaram de percurso e todas conservaram a decisão final. Na reanálise de respostas de IA, o gabarito reproduziu a contagem de 120 em 160 pares. A proporção descreve a tarefa e não mede a taxa de erro dos modelos.
 
@@ -85,10 +85,10 @@ Ao reutilizar, cite Tiago Felippe, a versão e a fonte, indique a licença e sin
 
 ## Conteúdo
 
-- `index.html`: conteúdo completo em português e inglês, inclusive os 33 registros; os links permanecem disponíveis sem JavaScript.
+- `index.html`: conteúdo completo em português e inglês, inclusive os 34 registros; os links permanecem disponíveis sem JavaScript.
 - `styles.css`: apresentação responsiva e estilos de impressão.
 - `script.js`: seleção de idioma, busca e filtro por etapa.
-- `publications.json` reúne os metadados do catálogo, da ficha E13, do relatório F55–F57, dos preprints e da nota técnica DA9.
+- `publications.json` reúne os metadados do catálogo, da ficha E13, do relatório F55–F57, dos preprints e das notas técnicas DA9 e DA10–DA39.
 - `.nojekyll`: publicação direta dos arquivos estáticos no GitHub Pages.
 
 O site não exige dependências, etapa de compilação, chaves de API ou serviços pagos. Para publicação no GitHub Pages, usar a raiz `/` da branch `main`.

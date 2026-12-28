@@ -5,6 +5,12 @@ Site estático bilíngue de Tiago Felippe, pesquisador independente, com trajet�
 **Site:** https://samaritano1988.github.io/  
 **ORCID:** https://orcid.org/0009-0005-8100-0348
 
+## GAPCORE · Descompasso Alfa DA10–DA39 · 28 de dezembro de 2026
+
+**Tiago Felippe (2026). [GAPCORE — Descompasso Alfa DA10–DA39. O que a resposta final esconde](gapcore-descompasso/da10-39/).** Nota técnica em português, v1.0. [Nota em PDF](gapcore-descompasso/da10-39/GAPCORE_Descompasso_Alfa_DA10-39_v1.pdf) · [Suplemento em ZIP](gapcore-descompasso/da10-39/GAPCORE_Descompasso_Alfa_DA10-39_Suplemento_v1.zip) · [Citação BibTeX](gapcore-descompasso/da10-39/CITACAO.bib).
+
+Em uma comparação do GAPCORE, 160 de 572 entradas mudaram de percurso e todas conservaram a decisão final. Na reanálise de respostas de IA, o gabarito reproduziu a contagem de 120 em 160 pares. A proporção descreve a tarefa e não mede a taxa de erro dos modelos.
+
 ## GAPCORE · Descompasso Alfa DA9 · 27 de dezembro de 2026
 
 **Tiago Felippe (2026). [GAPCORE — Descompasso Alfa DA9. Dois erros possíveis e o custo de decidir com dez perguntas](gapcore-descompasso/da9/).** Nota técnica em português, v1.0. [DOI 10.5281/zenodo.25693326](https://doi.org/10.5281/zenodo.25693326) · [Zenodo](https://zenodo.org/records/25693326) · [PDF](gapcore-descompasso/da9/GAPCORE_DA9_Nota_Tecnica_20261227_v1.pdf) · [Suplemento](gapcore-descompasso/da9/GAPCORE_DA9_Suplemento_20261227_v1.zip) · [BibTeX](gapcore-descompasso/da9/CITACAO.bib).

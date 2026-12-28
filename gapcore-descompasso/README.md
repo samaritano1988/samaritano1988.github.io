@@ -6,7 +6,9 @@ Ana relata que João pediu um relatório. Pedro entende que pode enviá-lo. Como
 
 [Zenodo](https://zenodo.org/records/25672829) · [DOI 10.5281/zenodo.25672829](https://doi.org/10.5281/zenodo.25672829) · [Preprint em PDF](GAPCORE_Descompasso_Alfa_v1.0.0.pdf) · [Ler no GitHub](PREPRINT.md) · [Dados e código em ZIP](GAPCORE_Descompasso_Alfa_Suplemento_v1.0.0.zip) · [Citação BibTeX](CITACAO.bib)
 
-## Outra publicação da série
+## Outros trabalhos da série
+
+[Descompasso Alfa DA10–DA39 — O que a resposta final esconde](da10-39/) · Síntese técnica v1.0.
 
 [Descompasso Alfa DA9 — Dois erros possíveis e o custo de decidir com dez perguntas](da9/) · Nota técnica v1.0 · [DOI 10.5281/zenodo.25693326](https://doi.org/10.5281/zenodo.25693326). A DA9 tem arquivos e citação próprios.
 

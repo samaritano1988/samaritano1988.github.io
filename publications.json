@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0.0",
-  "updated": "2026-12-27",
+  "updated": "2026-12-28",
   "author": "Tiago Felippe",
   "orcid": "0009-0005-8100-0348",
   "orcid_url": "https://orcid.org/0009-0005-8100-0348",
@@ -970,5 +970,31 @@
     "concept_doi": "10.5281/zenodo.25693325",
     "license_url": "https://creativecommons.org/licenses/by/4.0/",
     "code_license_url": "https://opensource.org/license/mit"
+  },
+  "report_descompasso_da10_39": {
+    "title": "GAPCORE — Descompasso Alfa DA10–DA39. O que a resposta final esconde",
+    "author": "Tiago Felippe",
+    "orcid": "0009-0005-8100-0348",
+    "date": "2026-12-28",
+    "version": "1.0",
+    "language": "pt",
+    "resource_type": "report",
+    "license": "CC BY 4.0 (text, documentation and data), MIT (code)",
+    "repository": "https://github.com/samaritano1988/samaritano1988.github.io/tree/main/gapcore-descompasso/da10-39",
+    "files": [
+      {
+        "url": "https://samaritano1988.github.io/gapcore-descompasso/da10-39/GAPCORE_Descompasso_Alfa_DA10-39_v1.pdf",
+        "sha256": "e41dfba82bcff60175ee51acc249489c108938242eeb03bf5032cf50c9559eb8",
+        "bytes": 96484
+      },
+      {
+        "url": "https://samaritano1988.github.io/gapcore-descompasso/da10-39/GAPCORE_Descompasso_Alfa_DA10-39_Suplemento_v1.zip",
+        "sha256": "2e67d783452f624996248576fabddb4f343ccbdb72f4ba3764742789e3a2f63a",
+        "bytes": 5545694
+      }
+    ],
+    "license_url": "https://creativecommons.org/licenses/by/4.0/",
+    "code_license_url": "https://opensource.org/license/mit",
+    "availability": "GitHub"
   }
 }
